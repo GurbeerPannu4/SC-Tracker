@@ -2,11 +2,6 @@
 
 A full-stack dashboard that shows live prices for the **top 50 cryptocurrencies** and **30 large US stocks**, with interactive price charts for crypto. Built with a **React** frontend and a **FastAPI (Python)** backend.
 
-![SC Tracker screenshot](docs/screenshot.png)
-
-<!-- Optional: add a live link here once deployed -->
-<!-- **Live demo:** https://your-app.example.com -->
-
 ## Features
 
 - **Crypto and Stocks tabs** with price, change since the previous period, and a 7-day trend line for each crypto
